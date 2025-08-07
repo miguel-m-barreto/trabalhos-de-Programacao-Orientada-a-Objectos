@@ -1,0 +1,34 @@
+landmark1 added.
+gossiper1 is a gossiper.
+gossiper2 is a gossiper.
+gossiper1 is now at landmark1.
+gossiper2 is now at landmark1.
+gossiper1 joined gossiper2, at the landmark1.
+Have you heard about gossiper1? A
+Have you heard about gossiper1? B
+Have you heard about gossiper1? C
+Have you heard about gossiper1? D
+Exception in thread "main" java.lang.NullPointerException
+Have you heard about gossiper1? E
+	at DataStructures.QueueClass.searchIndexOf(QueueClassCircular.java:82)
+Have you heard about gossiper1? F
+Have you heard about gossiper1? G
+	at People.AbstractPerson.hasGossip(AbstractPerson.java:76)
+	at AppClass.shareWithGroup(AppClass.java:117)
+	at AppClass.shareGossip(AppClass.java:131)
+	at Main.shared(Main.java:327)
+	at Main.shareGossip(Main.java:354)
+	at Main.main(Main.java:103)
+Have you heard about gossiper1? H
+Have you heard about gossiper1? I
+gossiper1 knows things:
+A
+B
+C
+D
+E
+F
+G
+H
+I
+gossiper2 knows nothing!
